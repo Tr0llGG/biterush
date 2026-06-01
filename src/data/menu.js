@@ -1,9 +1,9 @@
 export const CATEGORIES = [
-  { id: 'burgers', title: 'Бургеры', icon: '🍔' },
-  { id: 'pizza', title: 'Пицца', icon: '🍕' },
-  { id: 'sushi', title: 'Суши', icon: '🍣' },
-  { id: 'desserts', title: 'Десерты', icon: '🍰' },
-  { id: 'drinks', title: 'Напитки', icon: '🥤' },
+  { id: 'burgers', title: 'Бургеры'},
+  { id: 'pizza', title: 'Пицца'},
+  { id: 'sushi', title: 'Суши'},
+  { id: 'desserts', title: 'Десерты'},
+  { id: 'drinks', title: 'Напитки'},
 ]
 
 export const SIZE_OPTIONS = [
@@ -142,31 +142,26 @@ export const popularCategories = [
   {
     id: 'burgers',
     title: 'Бургеры',
-    icon: '🍔',
     image: pexelsImage(1633578, 800),
   },
   {
     id: 'pizza',
     title: 'Пицца',
-    icon: '🍕',
     image: pexelsImage(1146760, 800),
   },
   {
     id: 'sushi',
     title: 'Суши',
-    icon: '🍣',
     image: "https://sushibox.kz/api/uploads/26b3e7ac25cb44e4894da08d594d97d4.png",
   },
   {
     id: 'desserts',
     title: 'Десерты',
-    icon: '🍰',
     image: pexelsImage(291528, 800),
   },
   {
     id: 'drinks',
     title: 'Напитки',
-    icon: '🥤',
     image: "https://elitclub.kz/upload/images/80824_589786_16.jpg",
   },
 ]
