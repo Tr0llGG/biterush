@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BiteRush</title>
+    <script>
+      ;(function () {
+        var base = '/biterush/'
+        var path = location.pathname.replace(base, '') + location.search + location.hash
+        location.replace(base + path)
+      })()
+    </script>
+  </head>
+  <body></body>
+</html>
